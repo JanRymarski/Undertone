@@ -1,5 +1,5 @@
 {
-  "name": "backseat-blog",
+  "name": "undertone-blog",
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
